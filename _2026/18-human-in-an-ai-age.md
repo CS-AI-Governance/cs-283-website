@@ -6,6 +6,7 @@ date: 2026-11-30
 unit: 6
 unit_title: "The AI Economy and Living with AI"
 ready: true
+slides: /assets/slides/CS283_Lecture18_Public.pdf
 summary: >-
   This lecture incorporates technical examples to probe questions of human
   agency, creativity, and uniqueness. Students will compare human vs. machine
