@@ -12,6 +12,7 @@ deadlines:
     date: "Sun Jan 3"
     track: law
 ready: true
+slides: /assets/slides/CS283_Lecture19_Public.pdf
 summary: >-
   This session explores a range of plausible futures for AI, including dystopian
   outcomes such as existential risk, utopian promises like disease eradication,
