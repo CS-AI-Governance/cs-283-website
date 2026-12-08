@@ -43,8 +43,6 @@
         <td class="cal-slides">
           {%- if doc.slides -%}
             <a href="{{ doc.slides | relative_url }}">[slides]</a>
-          {%- else -%}
-            <span class="cal-slides-tbd">[slides]</span>
           {%- endif -%}
         </td>
         <td class="cal-deadline">
@@ -68,8 +66,6 @@
         <td class="cal-slides">
           {%- if row.slides -%}
             <a href="{{ row.slides | relative_url }}">[slides]</a>
-          {%- else -%}
-            <span class="cal-slides-tbd">[slides]</span>
           {%- endif -%}
         </td>
         <td class="cal-deadline"></td>

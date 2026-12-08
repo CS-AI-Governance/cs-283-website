@@ -292,10 +292,10 @@ by guessing:
       PDF; the instructors added it, and the Sept 2026 syllabus supplied its
       summary and readings. (Lecture 16 exists in the PDF's body but is missing
       from its TOC.)
-- [ ] Slide decks — every `/schedule/` row shows an inert `[slides]` placeholder
-      until a lecture gets a `slides:` URL in its front matter. That one key
-      also puts a `[slides]` link under the date on the lecture page itself
-      (no placeholder there). Decks live in `assets/slides/`; L1–L15 and L17–L19 are in (L16 had no slides; L19 merges three decks). Section rows take the
+- [x] Slide decks — a lecture's `slides:` URL in its front matter puts a
+      `[slides]` link in its `/schedule/` row and under the date on the lecture
+      page itself. Rows without a deck show nothing: the greyed-out `[slides]`
+      placeholder was removed once the course ended (Dec 2026). Decks live in `assets/slides/`; L1–L15 and L17–L19 are in (L16 had no slides; L19 merges three decks). Section rows take the
       same `slides:` key on their `- section: true` row in `_modules/`; decks live in
       `assets/slides/section/` (`CS283_WeekN_Section_Public.pdf`); Weeks 2–4 and 7 are in; Week 7's (best practices for writing with generative AI) is also linked from `/resources/`, under the AI-tools policy.
       Each section row also carries `week:` (2–10; fall break is unnumbered), and

@@ -110,13 +110,6 @@
   white-space: nowrap;
 }
 
-/* Placeholder until a deck exists: same shape as the real link, visibly inert. */
-.cal-slides-tbd {
-  font-family: "Courier Prime", monospace;
-  font-size: 0.78rem;
-  color: #aaa;
-}
-
 .cal-slides a {
   font-family: "Courier Prime", monospace;
   font-size: 0.78rem;
@@ -277,8 +270,7 @@
     color: #aaa;
   }
 
-  .cal-num,
-  .cal-slides-tbd {
+  .cal-num {
     color: #777;
   }
 
